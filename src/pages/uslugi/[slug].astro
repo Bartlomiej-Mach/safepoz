@@ -1,0 +1,103 @@
+---
+import { getCollection } from 'astro:content';
+import { render } from 'astro:content';
+import { Image } from 'astro:assets';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import ServiceHeader from '../../components/services/ServiceHeader.astro';
+import ServiceArticle from '../../components/services/ServiceArticle.astro';
+import ServiceSidebar from '../../components/services/ServiceSidebar.astro';
+import RelatedServices from '../../components/services/RelatedServices.astro';
+import { getServiceImage } from '../../data/service-images';
+
+export async function getStaticPaths() {
+  const services = await getCollection('services');
+  return services.map((service) => ({
+    params: { slug: service.data.slug },
+    props: { service },
+  }));
+}
+
+const { service } = Astro.props;
+const { Content } = await render(service);
+const allServices = (await getCollection('services')).sort((a, b) => a.data.order - b.data.order);
+const cover = getServiceImage(service.data.slug);
+
+function plainText(body: string) {
+  return body
+    .replace(/<[^>]*>/g, ' ')
+    .replace(/^#{1,6}\s*/gm, '')
+    .replace(/^[>*+-]\s*/gm, '')
+    .replace(/\|/g, ' ')
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
+const description = service.data.excerpt
+  ? service.data.excerpt
+  : plainText(service.body).slice(0, 155);
+const breadcrumbJsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Usługi', item: 'https://safepoz.pl/uslugi/' },
+    { '@type': 'ListItem', position: 2, name: service.data.title, item: `https://safepoz.pl/uslugi/${service.data.slug}/` },
+  ],
+};
+const serviceJsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'Service',
+  name: service.data.title,
+  description,
+  provider: {
+    '@type': 'Organization',
+    name: 'SAFEPOŻ',
+  },
+};
+const jsonLd = [breadcrumbJsonLd, serviceJsonLd];
+
+const index = allServices.findIndex((item) => item.data.order === service.data.order);
+const related = [
+  allServices[(index + 1) % allServices.length],
+  allServices[(index + 2) % allServices.length],
+  allServices[(index + 3) % allServices.length],
+];
+---
+
+<BaseLayout
+  title={`${service.data.title} | SAFEPOŻ`}
+  description={description}
+  showCities={true}
+  ogImage={cover.src}
+  jsonLd={jsonLd}
+>
+  <ServiceHeader title={service.data.title} />
+  <div class="service-page">
+    <div class="container">
+      <div class="service-page__cover">
+        <Image
+          src={cover}
+          alt={service.data.imageAlt}
+          widths={[640, 960, 1440, 1600]}
+          sizes="(min-width: 1024px) 75rem, 100vw"
+          loading="eager"
+          fetchpriority="high"
+        />
+      </div>
+      <div class="service-page__layout">
+        <ServiceArticle>
+          <Content />
+        </ServiceArticle>
+        <ServiceSidebar services={allServices} currentSlug={service.data.slug} />
+      </div>
+    </div>
+  </div>
+  <RelatedServices services={related} />
+  <section class="service-cta-band" aria-labelledby="service-cta-title">
+    <div class="service-cta-band__pattern" aria-hidden="true"></div>
+    <div class="container service-cta-band__content">
+      <p class="eyebrow">Porozmawiajmy o Twoim obiekcie</p>
+      <h2 id="service-cta-title">Potrzebujesz wsparcia w zakresie ochrony przeciwpożarowej?</h2>
+      <a class="btn btn--secondary btn--lg" href="/kontakt">Zapytaj o Ofertę</a>
+    </div>
+  </section>
+</BaseLayout>

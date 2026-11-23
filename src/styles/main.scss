@@ -7,11 +7,12 @@
 @use 'layout/header';
 @use 'layout/footer';
 @use 'components/button';
-@use 'components/card';
-@use 'components/form';
-@use 'components/navbar';
 @use 'components/hero';
 @use 'components/service-card';
 @use 'components/interlude';
 @use 'components/city-area';
 @use 'components/design-system';
+@use 'components/service-detail';
+@use 'components/service-list';
+@use 'components/city-page';
+@use 'components/accessibility';

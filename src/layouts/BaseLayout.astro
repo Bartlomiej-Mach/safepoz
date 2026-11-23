@@ -10,7 +10,15 @@ const {
   description = 'Przeglądy, projekty techniczne i dokumentacja PPOŻ dla obiektów budowlanych.',
   showCities = true,
   isHome = false,
+  ogImage,
+  jsonLd,
 } = Astro.props;
+
+const ogImageUrl = ogImage
+  ? ogImage.startsWith('http')
+    ? ogImage
+    : `https://safepoz.pl${ogImage}`
+  : undefined;
 ---
 
 <!doctype html>
@@ -21,11 +29,15 @@ const {
     <title>{title}</title>
     <meta name="description" content={description} />
     <meta name="theme-color" content="#0B1B2E" />
+    {ogImageUrl && <meta property="og:image" content={ogImageUrl} />}
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="pl_PL" />
     <link rel="canonical" href={`https://safepoz.pl${Astro.url.pathname}`} />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+    {jsonLd && <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />}
   </head>
   <body class:list={['site-body', { 'site-body--home': isHome }]}>
     <a class="skip-link" href="#main-content">Przejdź do treści</a>

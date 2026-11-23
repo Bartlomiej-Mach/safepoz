@@ -13,7 +13,9 @@ import { services } from '../../data/services.ts';
       </p>
     </div>
     <div class="services__grid">
-      {services.map((service, index) => <ServiceCard {...service} number={`0${index + 1}`} />)}
+      {services.map((service, index) => (
+        <ServiceCard {...service} number={String(index + 1).padStart(2, '0')} />
+      ))}
     </div>
   </div>
 </section>

@@ -1,0 +1,41 @@
+---
+import { Image } from 'astro:assets';
+import { getServiceImage } from '../../data/service-images';
+
+interface Props {
+  services: Array<{ data: { title: string; slug: string; excerpt: string } }>;
+}
+
+const { services } = Astro.props;
+---
+
+<section class="related-services" aria-labelledby="related-services-title">
+  <div class="container">
+    <div class="section-heading">
+      <p class="eyebrow">Więcej usług</p>
+      <h2 id="related-services-title">Zobacz także</h2>
+    </div>
+    <div class="related-services__grid">
+      {services.map((service) => (
+        <article class="related-service-card">
+          <a href={`/uslugi/${service.data.slug}/`} aria-label={service.data.title}>
+            <div class="related-service-card__image">
+              <Image
+                src={getServiceImage(service.data.slug)}
+                alt=""
+                widths={[360, 720]}
+                sizes="(min-width: 1024px) 33vw, 100vw"
+                loading="lazy"
+              />
+            </div>
+            <h3>{service.data.title}</h3>
+          </a>
+          <a class="btn btn--ghost btn--md" href={`/uslugi/${service.data.slug}/`}>
+            Dowiedz się więcej
+            <i class="btn__icon fa-solid fa-arrow-right" aria-hidden="true"></i>
+          </a>
+        </article>
+      ))}
+    </div>
+  </div>
+</section>

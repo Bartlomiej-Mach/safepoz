@@ -51,5 +51,38 @@ import { cities } from '../data/cities.ts';
         {cities.slice(0, 6).map((city) => <a class="city-pill" href={`/uslugi-ppoz/${city.slug}`}>{city.name}<i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>)}
       </div>
     </section>
+    <section class="design-system__section" aria-labelledby="breadcrumb-title">
+      <h2 id="breadcrumb-title">Odcinek nawigacyjny usług</h2>
+      <nav class="service-breadcrumb" aria-label="Przykład odcinka nawigacyjnego">
+        <ol>
+          <li><a href="/uslugi">Usługi</a></li>
+          <li aria-current="page">Audyt PPOŻ.</li>
+        </ol>
+      </nav>
+    </section>
+    <section class="design-system__section" aria-labelledby="prose-title">
+      <h2 id="prose-title">Proza i tabela usługi</h2>
+      <article class="service-article">
+        <h2>Przegląd systemu</h2>
+        <p>Regularny przegląd systemu pozwala utrzymać gotowość obiektu i spełnić obowiązki właściciela lub zarządcy.</p>
+        <h3>Zakres przeglądu</h3>
+        <ul>
+          <li>Kontrola stanu technicznego urządzeń.</li>
+          <li>Weryfikacja współdziałania instalacji.</li>
+        </ul>
+        <div class="service-table-scroll">
+          <table>
+            <caption class="sr-only">Przykładowa tabela usługi</caption>
+            <thead>
+              <tr><th scope="col">Symbol</th><th scope="col">Grupa pożaru</th><th scope="col">Opis</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>A</td><td>Ciała stałe</td><td>Materiały organiczne.</td></tr>
+              <tr><td>B</td><td>Ciecze i materiały topniejące</td><td>Paliwa i oleje.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </article>
+    </section>
   </div>
 </BaseLayout>

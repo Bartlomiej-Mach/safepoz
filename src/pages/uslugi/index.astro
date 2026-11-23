@@ -1,0 +1,52 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import ServiceCard from '../../components/sections/ServiceCard.astro';
+import { services } from '../../data/services';
+
+const groups = [
+  { id: 'przeglady-serwis', title: 'Przeglądy i serwis', indexes: [0, 1, 2, 3, 4, 5, 6] },
+  { id: 'dokumentacja-projekty', title: 'Dokumentacja i projekty', indexes: [7, 11, 12, 13, 14, 10] },
+  { id: 'szkolenia-odbior', title: 'Szkolenia i odbiory', indexes: [8, 9, 15] },
+];
+---
+
+<BaseLayout
+  title="Usługi PPOŻ | SAFEPOŻ"
+  description="Przeglądy, serwis, projekty i dokumentacja ochrony przeciwpożarowej SAFEPOŻ."
+  showCities={true}
+>
+  <section class="service-list">
+    <header class="service-list__header">
+      <div class="container">
+        <nav class="service-breadcrumb" aria-label="Odcinek nawigacyjny">
+          <ol>
+            <li><span aria-current="page">Usługi</span></li>
+          </ol>
+        </nav>
+        <p class="eyebrow">Kompleksowa obsługa PPOŻ</p>
+        <h1>Usługi PPOŻ</h1>
+      </div>
+    </header>
+    <div class="container service-list__groups">
+      {groups.map((group) => (
+        <section class="service-list__group" aria-labelledby={`group-${group.id}`}>
+          <h2 id={`group-${group.id}`}>{group.title}</h2>
+          <div class="services__grid">
+            {group.indexes.map((index) => {
+              const service = services[index];
+              return (
+                <ServiceCard
+                  number={String(index + 1).padStart(2, '0')}
+                  title={service.title}
+                  description={service.description}
+                  href={service.href}
+                  icon={service.icon}
+                />
+              );
+            })}
+          </div>
+        </section>
+      ))}
+    </div>
+  </section>
+</BaseLayout>

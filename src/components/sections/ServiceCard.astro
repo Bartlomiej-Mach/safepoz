@@ -4,22 +4,16 @@ interface Props {
   title: string;
   description: string;
   href: string;
-  icon: 'inspection' | 'project' | 'documentation' | 'consulting';
+  icon: string;
 }
 
 const { number, title, description, href, icon } = Astro.props;
-const iconClasses = {
-  inspection: 'fa-clipboard-check',
-  project: 'fa-compass-drafting',
-  documentation: 'fa-file-lines',
-  consulting: 'fa-comments',
-};
 ---
 
 <article class="service-card">
   <div class="service-card__topline">
     <span class="service-card__number">{number}</span>
-    <i class:list={['service-card__icon', 'fa-solid', iconClasses[icon]]} aria-hidden="true"></i>
+    <i class:list={['service-card__icon', 'fa-solid', icon]} aria-hidden="true"></i>
   </div>
   <h3 class="service-card__title">{title}</h3>
   <p class="service-card__description">{description}</p>

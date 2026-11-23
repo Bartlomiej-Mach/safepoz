@@ -1,0 +1,21 @@
+---
+title: "Serwis i przegląd przeciwpożarowego wyłącznika prądu (PWP)"
+slug: "serwis-przeglad-pwp"
+order: 3
+image: "/src/assets/images/services/serwis-przeglad-pwp.jpg"
+imageAlt: "Przeciwpożarowy przycisk wyłącznika prądu przy wejściu"
+imageBrief: "red emergency power cut-off button near building entrance"
+excerpt: ""
+group: "Przeglądy i serwis"
+---
+
+Przeciwpożarowy wyłącznik prądu (PWP) to kluczowe urządzenie z zakresu bezpieczeństwa pożarowego, którego zadaniem jest odcięcie dopływu energii elektrycznej do budynku lub jego wyznaczonych stref, ułatwiając i zabezpieczając akcję ratowniczo-gaśniczą straży pożarnej.
+## Kiedy jest stosowany? (Wymogi wg § 183 ust. 2 Warunków Technicznych)
+Zgodnie z § 183 ust. 2 Rozporządzenia Ministra Infrastruktury w sprawie warunków technicznych, jakim powinny odpowiadać budynki i ich usytuowanie, przeciwpożarowy wyłącznik prądu należy stosować w:
+- Strefach pożarowych o kubaturze przekraczającej 1000 m3
+- Strefach pożarowych zawierających strefy zagrożenia wybuchem (niezależnie od ich kubatury).
+## Jak działa PWP? (Wymogi wg § 183 ust. 3 i 4 Warunków Technicznych)
+- Przycisk uruchamiający PWP umieszcza się w pobliżu głównego wejścia do budynku lub złącza oraz odpowiednio go oznakowuje, tak aby strażacy mieli do niego natychmiastowy i bezproblemowy dostęp.
+- Uruchomienie następuje ręcznie – poprzez wciśnięcie przycisku sterowniczego, co wysyła impuls do wyzwalacza aparatów wykonawczych w rozdzielnicy.
+## Przegląd systemu
+Regularny przegląd przeciwpożarowego wy łącznika prądu (PWP) pozwala utrzymać gotowość obiektu i spełnić obowiązki właściciela lub zarządcy. SAFEPOŻ wykonuje przeglądy PWP i prowadzi czynności konserwacyjne, zgodnie z zasadami i w sposób określony w Polskich Normach dotyczących urządzeń przeciwpożarowych, w dokumentacji techniczno-ruchowej oraz w instrukcjach obsługi, opracowanych przez ich producentów. Przeglądy techniczne i czynności konserwacyjne powinny być przeprowadzane w okresach ustalonych przez producenta, nie rzadziej jednak niż raz w roku.

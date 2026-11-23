@@ -1,0 +1,40 @@
+---
+interface Props {
+  services: Array<{ data: { title: string; slug: string } }>;
+  currentSlug: string;
+}
+
+const { services, currentSlug } = Astro.props;
+---
+
+<aside class="service-sidebar" aria-label="Informacje i lista usług">
+  <div class="service-sidebar__card">
+    <p class="eyebrow">Bezpieczeństwo obiektu</p>
+    <a class="btn btn--primary btn--lg" href="/kontakt">Zapytaj o Ofertę</a>
+    <dl class="service-sidebar__contact">
+      <div>
+        <dt>Telefon</dt>
+        <dd><a href="tel:+48538111324">538 111 324</a></dd>
+      </div>
+      <div>
+        <dt>E-mail</dt>
+        <dd><a href="mailto:safepozbiuro@gmail.com">safepozbiuro@gmail.com</a></dd>
+      </div>
+    </dl>
+  </div>
+  <nav class="service-sidebar__nav" aria-label="Wszystkie usługi">
+    <h2>Wszystkie usługi</h2>
+    <ul>
+      {services.map((service) => (
+        <li>
+          <a
+            href={`/uslugi/${service.data.slug}/`}
+            aria-current={service.data.slug === currentSlug ? 'page' : undefined}
+          >
+            {service.data.title}
+          </a>
+        </li>
+      ))}
+    </ul>
+  </nav>
+</aside>
