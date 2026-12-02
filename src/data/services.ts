@@ -128,4 +128,20 @@ export const services = [
     href: '/uslugi/sprawdzenie-ewakuacji/',
     icon: 'fa-person-walking-arrow-right',
   },
+  {
+    slug: 'nadzor-ppoz-obiektu',
+    title: 'Nadzór PPOŻ obiektu',
+    description:
+      'Świadczymy zewnętrzny nadzór nad ochroną przeciwpożarową obiektu, kontrolując terminy przeglądów, zabezpieczenia techniczne oraz bieżące wymagania eksploatacyjne.',
+    href: '/uslugi/nadzor-ppoz-obiektu/',
+    icon: 'fa-shield-halved',
+  },
+  {
+    slug: 'oznakowanie-budynku-znakami-bezpieczenstwa',
+    title: 'Oznakowanie budynku znakami bezpieczeństwa',
+    description:
+      'Dobieramy i montujemy znaki bezpieczeństwa, znaki ewakuacyjne oraz oznaczenia sprzętu przeciwpożarowego zgodnie z obowiązującymi normami i wymaganiami obiektu.',
+    href: '/uslugi/oznakowanie-budynku-znakami-bezpieczenstwa/',
+    icon: 'fa-person-through-window',
+  },
 ];

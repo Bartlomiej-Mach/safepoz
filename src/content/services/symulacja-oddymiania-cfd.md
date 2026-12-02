@@ -3,7 +3,7 @@ title: "Symulacja oddymiania CFD"
 slug: "symulacja-oddymiania-cfd"
 order: 11
 image: "/src/assets/images/services/symulacja-oddymiania-cfd.jpg"
-imageAlt: "Wizualizacja symulacji oddymiania i rozkładu temperatury"
+imageAlt: "Osoba korzystająca z gogli VR przy komputerowej symulacji"
 imageBrief: "smoke simulation visualization of a hall (colored temperature/visibility plot)"
 excerpt: ""
 group: "Dokumentacja i projekty"

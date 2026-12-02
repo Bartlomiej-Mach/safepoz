@@ -3,7 +3,7 @@ title: "Przygotowanie budynków do odbioru Straży Pożarnej PSP"
 slug: "przygotowanie-do-odbioru-psp"
 order: 10
 image: "/src/assets/images/services/przygotowanie-do-odbioru-psp.jpg"
-imageAlt: "Strażak i inżynier dokonujący kontroli budynku"
+imageAlt: "Pracownik budowlany w kasku trzymający dokumentację kontrolną"
 imageBrief: "firefighter and engineer inspecting a building"
 excerpt: ""
 group: "Szkolenia i odbiory"

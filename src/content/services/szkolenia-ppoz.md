@@ -3,7 +3,7 @@ title: "Szkolenia z zakresu ochrony ppoż."
 slug: "szkolenia-ppoz"
 order: 9
 image: "/src/assets/images/services/szkolenia-ppoz.jpg"
-imageAlt: "Pracownicy podczas praktycznego szkolenia gaśniczego"
+imageAlt: "Uczestnicy praktycznego szkolenia ćwiczący gaszenie pożaru gaśnicą"
 imageBrief: "employees learning to use an extinguisher in a training session"
 excerpt: ""
 group: "Szkolenia i odbiory"

@@ -3,7 +3,7 @@ title: "Projekt, serwis i przegląd systemu oddymiania"
 slug: "projekt-serwis-przeglad-oddymiania"
 order: 2
 image: "/src/assets/images/services/projekt-serwis-przeglad-oddymiania.jpg"
-imageAlt: "Wentylatory i klapy systemu oddymiania w budynku"
+imageAlt: "Przemysłowe kanały wentylacyjne odprowadzające powietrze na dachu"
 imageBrief: "roof smoke vent / smoke exhaust fans in an industrial hall or stairwell"
 excerpt: ""
 group: "Przeglądy i serwis"

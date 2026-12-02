@@ -3,7 +3,7 @@ title: "Przegląd i badanie hydrantów wewnętrznych i zewnętrznych"
 slug: "przeglad-badanie-hydrantow"
 order: 6
 image: "/src/assets/images/services/przeglad-badanie-hydrantow.jpg"
-imageAlt: "Szafka hydrantowa z wężem i prądownicą"
+imageAlt: "Zbliżenie czerwonego hydrantu przeciwpożarowego na ulicy"
 imageBrief: "indoor hydrant cabinet with hose, or an outdoor hydrant being flow-tested"
 excerpt: ""
 group: "Przeglądy i serwis"

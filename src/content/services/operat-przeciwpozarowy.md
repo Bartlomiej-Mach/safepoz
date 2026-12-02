@@ -3,7 +3,7 @@ title: "Operat przeciwpożarowy"
 slug: "operat-przeciwpozarowy"
 order: 15
 image: "/src/assets/images/services/operat-przeciwpozarowy.jpg"
-imageAlt: "Teren magazynowania odpadów z drogą pożarową"
+imageAlt: "Plan budynku i kask ochronny na dokumentacji technicznej"
 imageBrief: "waste storage yard with fire access road"
 excerpt: ""
 group: "Dokumentacja i projekty"

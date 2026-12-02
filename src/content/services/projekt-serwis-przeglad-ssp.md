@@ -3,7 +3,7 @@ title: "Projekt, serwis i przegląd systemu sygnalizacji pożarowej (SSP)"
 slug: "projekt-serwis-przeglad-ssp"
 order: 1
 image: "/src/assets/images/services/projekt-serwis-przeglad-ssp.jpg"
-imageAlt: "Urządzenia systemu sygnalizacji pożarowej w nowoczesnym korytarzu"
+imageAlt: "Czujka systemu sygnalizacji pożarowej zamontowana na suficie"
 imageBrief: "ceiling smoke detector and fire alarm control panel in a modern corridor"
 excerpt: ""
 group: "Przeglądy i serwis"
@@ -36,7 +36,7 @@ b) wielokondygnacyjnych o powierzchni strefy pożarowej powyżej 2 500 m2;
 21) bibliotekach, których zbiory w całości lub w części tworzą narodowy zasób biblioteczny.
 System sygnalizacji pożaru coraz częściej wymagany jest obligatoryjnie przez firmy ubezpieczeniowe, co wpływa na poprawę bezpieczeństwa budynku (bezzwłoczna transmisja alarmu pożarowego )
 
-projekt systemu sygnalizacji pożaru
+## projekt systemu sygnalizacji pożaru
 Projekty techniczne urządzeń przeciwpożarowych stanowią fundament formalno-prawny oraz wykonawczy dla prawidłowej instalacji systemów w obiekcie. Każde opracowanie powstaje w oparciu o aktualne normy oraz wymagania Rozporządzenia MSWiA w sprawie ochrony przeciwpożarowej budynków. Wykonane projekty podlegają uzgodnieniu z rzeczoznawcą ds. zabezpieczeń przeciwpożarowych pod kątem zgodności z wymaganiami techniczno-budowlanymi. Prawidłowo przygotowana specyfikacja zapewnia bezproblemowy odbiór instalacji przez Państwową Straż Pożarną oraz jej niezawodny współudział w spójnym systemie bezpieczeństwa obiektu. Wykonywane przez nas projekty są zgodne z polskimi normami i wytycznymi. Niektóre przypadki wymagają korzystania z innych zapisów takich jak NFPA, dzięki czemu możliwe jest jak najmniejsze modyfikowanie obiektu 
 z uwagi na projektowany system - dotyczy to głównie przypadków hal produkcyjno - magazynowych.
 ## Przegląd systemu

@@ -1,0 +1,140 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { cities } from '../data/cities.ts';
+import { services } from '../data/services.ts';
+
+const silesianCities = cities.filter((city) => city.region === 'slask');
+const nationalCities = cities.filter((city) => city.region === 'polska');
+const featuredServices = services.slice(0, 6);
+const address = 'Daszyńskiego 40, 40-834 Katowice';
+const mapQuery = encodeURIComponent(`ul. ${address}`);
+---
+
+<BaseLayout
+  title="Kontakt | SAFEPOŻ"
+  description="Skontaktuj się z SAFEPOŻ. Zadzwoń, napisz lub odwiedź nas w Katowicach. Obsługujemy Śląsk oraz wybrane miasta w całej Polsce."
+  showCities={false}
+>
+  <section class="contact-header">
+    <div class="container contact-header__inner">
+      <nav class="service-breadcrumb" aria-label="Okruszki nawigacyjne">
+        <ol>
+          <li><a href="/">Strona główna</a></li>
+          <li aria-current="page">Kontakt</li>
+        </ol>
+      </nav>
+      <p class="eyebrow">Jesteśmy do Twojej dyspozycji</p>
+      <h1>Skontaktuj się z SAFEPOŻ</h1>
+      <p class="contact-header__lead">
+        Porozmawiajmy o ochronie przeciwpożarowej Twojego obiektu. Zadzwoń, napisz lub odwiedź nas w Katowicach.
+      </p>
+    </div>
+  </section>
+
+  <section class="contact-details section-pad" aria-labelledby="contact-details-title">
+    <div class="container">
+      <div class="section-heading">
+        <p class="eyebrow">Dane kontaktowe</p>
+        <h2 id="contact-details-title">Wybierz wygodny sposób kontaktu</h2>
+      </div>
+      <div class="contact-details__grid">
+        <article class="contact-card">
+          <i class="fa-solid fa-phone" aria-hidden="true"></i>
+          <h3>Telefon</h3>
+          <a href="tel:+48538111324">538 111 324</a>
+        </article>
+        <article class="contact-card">
+          <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+          <h3>E-mail</h3>
+          <a href="mailto:safepozbiuro@gmail.com">safepozbiuro@gmail.com</a>
+        </article>
+        <article class="contact-card">
+          <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+          <h3>Adres</h3>
+          <address>ul. Daszyńskiego 40<br />40-834 Katowice</address>
+          <a
+            class="contact-card__directions"
+            href={`https://www.google.com/maps/search/?api=1&query=${mapQuery}`}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Wyznacz trasę
+            <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+          </a>
+        </article>
+      </div>
+      <dl class="contact-details__company">
+        <div><dt>NIP</dt><dd>6491861825</dd></div>
+        <div><dt>REGON</dt><dd>277599717</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="contact-map" aria-labelledby="contact-map-title">
+    <div class="container">
+      <div class="section-heading">
+        <p class="eyebrow">Odwiedź nas</p>
+        <h2 id="contact-map-title">Znajdź nas w Katowicach</h2>
+      </div>
+      <div class="contact-map__frame">
+        <iframe
+          title="Mapa Google z lokalizacją SAFEPOŻ przy ul. Daszyńskiego 40 w Katowicach"
+          src={`https://www.google.com/maps?q=${mapQuery}&output=embed`}
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          allowfullscreen
+        ></iframe>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact-areas section-pad" aria-labelledby="contact-areas-title">
+    <div class="container">
+      <div class="section-heading">
+        <p class="eyebrow">Lokalnie i w całej Polsce</p>
+        <h2 id="contact-areas-title">Jakie miejscowości obsługujemy?</h2>
+        <p class="section-heading__lead">
+          Działamy na terenie województwa śląskiego oraz w wybranych miastach w Polsce. Wybierz miejscowość, aby zobaczyć zakres usług.
+        </p>
+      </div>
+      <div class="contact-areas__group">
+        <h3>Województwo śląskie</h3>
+        <ul class="contact-areas__list">
+          {silesianCities.map((city) => (
+            <li><a class="city-pill" href={`/uslugi-ppoz/${city.slug}`}>{city.name}</a></li>
+          ))}
+        </ul>
+      </div>
+      <div class="contact-areas__group">
+        <h3>Pozostałe miasta</h3>
+        <ul class="contact-areas__list">
+          {nationalCities.map((city) => (
+            <li><a class="city-pill" href={`/uslugi-ppoz/${city.slug}`}>{city.name}</a></li>
+          ))}
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact-services section-pad" aria-labelledby="contact-services-title">
+    <div class="container">
+      <div class="section-heading contact-services__heading">
+        <p class="eyebrow">Więcej usług</p>
+        <h2 id="contact-services-title">Zobacz także</h2>
+        <p class="section-heading__lead">Sprawdź, w czym możemy pomóc Twojej firmie lub zarządcy obiektu.</p>
+      </div>
+      <div class="contact-services__grid">
+        {featuredServices.map((service) => (
+          <a class="contact-services__link" href={service.href}>
+            <span>{service.title}</span>
+            <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+          </a>
+        ))}
+      </div>
+      <a class="btn btn--primary btn--lg contact-services__all" href="/uslugi">
+        Zobacz wszystkie usługi
+        <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+      </a>
+    </div>
+  </section>
+</BaseLayout>

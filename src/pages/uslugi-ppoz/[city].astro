@@ -37,6 +37,10 @@ const { city } = Astro.props;
           <section class="city-page__service">
             <h2>{service.title} {city.name}</h2>
             <p>{service.description}</p>
+            <a class="btn btn--ghost btn--md city-page__service-link" href={service.href}>
+              Zobacz więcej
+              <i class="btn__icon fa-solid fa-arrow-right" aria-hidden="true"></i>
+            </a>
           </section>
         ))}
       </div>

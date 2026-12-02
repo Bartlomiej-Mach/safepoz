@@ -1,11 +1,11 @@
 ---
+import logoImage from '../../assets/images/logo.avif';
 ---
 
 <header class="site-header" data-site-header>
   <div class="site-header__inner container">
     <a class="site-logo" href="/" aria-label="SAFEPOŻ, strona główna">
-      <span class="site-logo__mark" aria-hidden="true">S</span>
-      <span class="site-logo__word">SAFEPOŻ<span class="site-logo__period">.</span></span>
+      <img class="site-logo__image" src={logoImage.src} alt="" width={logoImage.width} height={logoImage.height} />
     </a>
     <button
       class="site-header__toggle"

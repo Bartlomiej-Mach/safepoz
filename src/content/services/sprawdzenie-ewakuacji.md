@@ -3,7 +3,7 @@ title: "Praktyczne sprawdzenie organizacji i warunków ewakuacji"
 slug: "sprawdzenie-ewakuacji"
 order: 16
 image: "/src/assets/images/services/sprawdzenie-ewakuacji.jpg"
-imageAlt: "Uczestnicy ćwiczeń ewakuacyjnych opuszczający budynek"
+imageAlt: "Zielony znak ewakuacyjny pod sufitem budynku"
 imageBrief: "people leaving a building via marked exit during a drill"
 excerpt: ""
 group: "Szkolenia i odbiory"

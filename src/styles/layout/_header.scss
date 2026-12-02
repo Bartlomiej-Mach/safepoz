@@ -52,6 +52,13 @@ body:not(.site-body--home) .site-header {
   color: var(--color-white);
   text-decoration: none;
 }
+.site-logo__image {
+  display: block;
+  width: auto;
+  max-width: 12rem;
+  height: 2.75rem;
+  object-fit: contain;
+}
 .site-logo__mark {
   display: grid;
   width: 2.2rem;

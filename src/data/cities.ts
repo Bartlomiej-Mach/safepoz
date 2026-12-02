@@ -84,8 +84,6 @@ const nationalCities = [
   'Łódź',
   'Wrocław',
   'Poznań',
-  'Gdańsk',
-  'Gdynia',
   'Kraków',
   'Rzeszów',
   'Radom',

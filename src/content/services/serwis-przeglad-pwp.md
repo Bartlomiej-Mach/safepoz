@@ -3,7 +3,7 @@ title: "Serwis i przegląd przeciwpożarowego wyłącznika prądu (PWP)"
 slug: "serwis-przeglad-pwp"
 order: 3
 image: "/src/assets/images/services/serwis-przeglad-pwp.jpg"
-imageAlt: "Przeciwpożarowy przycisk wyłącznika prądu przy wejściu"
+imageAlt: "Rozdzielnia elektryczna z wyłącznikami i aparaturą kontrolną"
 imageBrief: "red emergency power cut-off button near building entrance"
 excerpt: ""
 group: "Przeglądy i serwis"

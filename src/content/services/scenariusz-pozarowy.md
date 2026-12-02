@@ -3,7 +3,7 @@ title: "Scenariusz pożarowy"
 slug: "scenariusz-pozarowy"
 order: 12
 image: "/src/assets/images/services/scenariusz-pozarowy.jpg"
-imageAlt: "Schemat sterowania i współdziałania instalacji pożarowych"
+imageAlt: "Ręczny czerwony przycisk alarmu pożarowego na jasnej ścianie"
 imageBrief: "control room / schematic of fire scenario logic"
 excerpt: ""
 group: "Dokumentacja i projekty"

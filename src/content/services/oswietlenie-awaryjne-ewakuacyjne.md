@@ -3,7 +3,7 @@ title: "Projekt, przegląd i pomiar oświetlenia awaryjnego i ewakuacyjnego"
 slug: "oswietlenie-awaryjne-ewakuacyjne"
 order: 7
 image: "/src/assets/images/services/oswietlenie-awaryjne-ewakuacyjne.jpg"
-imageAlt: "Zielony znak EXIT w ciemnym korytarzu"
+imageAlt: "Biało-zielony znak wyjścia ewakuacyjnego nad przeszklonymi drzwiami"
 imageBrief: "illuminated green EXIT sign in a dark corridor"
 excerpt: ""
 group: "Przeglądy i serwis"

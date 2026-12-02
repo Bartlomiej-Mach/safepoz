@@ -3,7 +3,7 @@ title: "Audyt ppoż."
 slug: "audyt-ppoz"
 order: 14
 image: "/src/assets/images/services/audyt-ppoz.jpg"
-imageAlt: "Inżynier przeprowadzający audyt z tabletem i protokołami"
+imageAlt: "Inspektor w kasku i kamizelce odblaskowej sprawdzający budynek"
 imageBrief: "engineer with clipboard and tablet inspecting a building"
 excerpt: ""
 group: "Dokumentacja i projekty"

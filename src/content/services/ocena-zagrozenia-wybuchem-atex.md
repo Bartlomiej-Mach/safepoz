@@ -3,7 +3,7 @@ title: "Ocena zagrożenia wybuchem, dokument zabezpieczenia przed wybuchem ATEX"
 slug: "ocena-zagrozenia-wybuchem-atex"
 order: 13
 image: "/src/assets/images/services/ocena-zagrozenia-wybuchem-atex.jpg"
-imageAlt: "Zakład przemysłowy z oznaczeniami stref zagrożenia wybuchem"
+imageAlt: "Pożar obejmujący maszyny w zakładzie przemysłowym"
 imageBrief: "industrial plant with dust/gas hazard zone signage"
 excerpt: ""
 group: "Dokumentacja i projekty"

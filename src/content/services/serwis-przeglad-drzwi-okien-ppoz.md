@@ -3,7 +3,7 @@ title: "Serwis i przegląd drzwi ppoż. oraz okien przeciwpożarowych"
 slug: "serwis-przeglad-drzwi-okien-ppoz"
 order: 4
 image: "/src/assets/images/services/serwis-przeglad-drzwi-okien-ppoz.jpg"
-imageAlt: "Drzwi przeciwpożarowe z samozamykaczem na korytarzu"
+imageAlt: "Żółte drzwi ewakuacyjne w betonowej ścianie"
 imageBrief: "closed fire-rated door with self-closer in a corridor"
 excerpt: ""
 group: "Przeglądy i serwis"

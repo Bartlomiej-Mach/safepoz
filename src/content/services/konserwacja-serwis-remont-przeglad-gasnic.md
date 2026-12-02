@@ -3,7 +3,7 @@ title: "Konserwacja, serwis, remont i przegląd gaśnic"
 slug: "konserwacja-serwis-remont-przeglad-gasnic"
 order: 5
 image: "/src/assets/images/services/konserwacja-serwis-remont-przeglad-gasnic.jpg"
-imageAlt: "Technik kontrolujący gaśnice zamontowane na ścianie"
+imageAlt: "Dwie czerwone gaśnice przeciwpożarowe w metalowym schowku"
 imageBrief: "row of fire extinguishers on a wall with technician checking one"
 excerpt: ""
 group: "Przeglądy i serwis"
