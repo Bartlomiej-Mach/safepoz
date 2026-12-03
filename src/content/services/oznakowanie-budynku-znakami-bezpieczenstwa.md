@@ -2,9 +2,9 @@
 title: "Oznakowanie budynku znakami bezpieczeństwa"
 slug: "oznakowanie-budynku-znakami-bezpieczenstwa"
 order: 18
-image: "/src/assets/images/services/oznakowanie-budynku-znakami-bezpieczenstwa.jpg"
-imageAlt: "Oznaczenia gaśnicy i hydrantu na niebieskiej ścianie"
-imageBrief: "building evacuation and fire safety signs"
+image: "/src/assets/images/services/odbior-oznakowanie.jpeg"
+imageAlt: "Szafka hydrantowa w korytarzu budynku"
+imageBrief: "fire hose cabinet installed in a building corridor"
 excerpt: ""
 group: "Usługi ochronne"
 ---

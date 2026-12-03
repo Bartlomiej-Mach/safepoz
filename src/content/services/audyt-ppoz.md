@@ -2,9 +2,9 @@
 title: "Audyt ppoż."
 slug: "audyt-ppoz"
 order: 14
-image: "/src/assets/images/services/audyt-ppoz.jpg"
-imageAlt: "Inspektor w kasku i kamizelce odblaskowej sprawdzający budynek"
-imageBrief: "engineer with clipboard and tablet inspecting a building"
+image: "/src/assets/images/services/instrukcja audyt.jpg"
+imageAlt: "Plan ewakuacji z rozmieszczeniem urządzeń przeciwpożarowych i czujką dymu"
+imageBrief: "evacuation plan with fire safety equipment locations and a smoke detector"
 excerpt: ""
 group: "Dokumentacja i projekty"
 ---

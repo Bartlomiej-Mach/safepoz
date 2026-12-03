@@ -2,9 +2,9 @@
 title: "Instrukcja bezpieczeństwa pożarowego"
 slug: "instrukcja-bezpieczenstwa-pozarowego"
 order: 8
-image: "/src/assets/images/services/instrukcja-bezpieczenstwa-pozarowego.jpg"
-imageAlt: "Dokumentacja z planem budynku i kaskiem ochronnym na stole"
-imageBrief: "engineer reviewing building plans and evacuation plan on a desk"
+image: "/src/assets/images/services/instrukcja audyt.jpg"
+imageAlt: "Plan ewakuacji z rozmieszczeniem urządzeń przeciwpożarowych i czujką dymu"
+imageBrief: "evacuation plan with fire safety equipment locations and a smoke detector"
 excerpt: ""
 group: "Dokumentacja i projekty"
 ---
