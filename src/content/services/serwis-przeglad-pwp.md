@@ -11,7 +11,8 @@ group: "Przeglądy i serwis"
 
 Przeciwpożarowy wyłącznik prądu (PWP) to kluczowe urządzenie z zakresu bezpieczeństwa pożarowego, którego zadaniem jest odcięcie dopływu energii elektrycznej do budynku lub jego wyznaczonych stref, ułatwiając i zabezpieczając akcję ratowniczo-gaśniczą straży pożarnej.
 ## Kiedy jest stosowany? (Wymogi wg § 187, ust. 3 Warunków Technicznych)
-Zgodnie z § 187, ust. 3  Rozporządzenie Ministrwa Finansów i Gospodarki w sprawie warunków technicznych, jakim powinny odpowiadać budynki i ich usytuowanie, oraz warunków technicznych użytkowania budynków mieszkalnych
+Zgodnie z § 187, ust. 3  Rozporządzenie Ministrwa Finansów i Gospodarki w sprawie warunków technicznych, jakim powinny odpowiadać budynki i ich usytuowanie, oraz warunków technicznych użytkowania budynków mieszkalnych.
+Przeciwpożarowy wyłącznik prądu należy stosować w:
 - Strefach pożarowych o kubaturze przekraczającej 1000 m3
 - Strefach pożarowych zawierających strefy zagrożenia wybuchem (niezależnie od ich kubatury).
 ## Jak działa PWP? (Wymogi wg § 187 ust 5 Warunków Technicznych)
