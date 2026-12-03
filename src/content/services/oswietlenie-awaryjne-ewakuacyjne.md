@@ -29,5 +29,5 @@ Po zakończeniu prac przekazujemy komplet dokumentacji technicznej niezbędnej p
 - Wpis do książki eksploatacji oświetlenia awaryjnego / systemu ppoż.
 - Wykaz ewentualnych zaleceń pokontrolnych lub nieprawidłowości ze szczegółowym opisem wymaganych działań naprawczych.
 
-## projekt oświetlenia awaryjnego i ewakuacyjnego
+## Projekt oświetlenia awaryjnego i ewakuacyjnego
 Projekty techniczne urządzeń przeciwpożarowych stanowią fundament formalno-prawny oraz wykonawczy dla prawidłowej instalacji systemów w obiekcie. Każde opracowanie powstaje w oparciu o aktualne normy oraz wymagania Rozporządzenia MSWiA w sprawie ochrony przeciwpożarowej budynków. Wykonane projekty podlegają uzgodnieniu z rzeczoznawcą ds. zabezpieczeń przeciwpożarowych pod kątem zgodności z wymaganiami techniczno-budowlanymi. Prawidłowo przygotowana specyfikacja zapewnia bezproblemowy odbiór instalacji przez Państwową Straż Pożarną oraz jej niezawodny współudział w spójnym systemie bezpieczeństwa obiektu. Oświetlenie awaryjne należy wykonywać zgodnie z Polskimi Normami dotyczącymi wymagań w tym zakresie.
