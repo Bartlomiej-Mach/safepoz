@@ -14,7 +14,7 @@ Przeciwpożarowy wyłącznik prądu (PWP) to kluczowe urządzenie z zakresu bezp
 Zgodnie z § 187, ust. 3  Rozporządzenie Ministrwa Finansów i Gospodarki w sprawie warunków technicznych, jakim powinny odpowiadać budynki i ich usytuowanie, oraz warunków technicznych użytkowania budynków mieszkalnych
 - Strefach pożarowych o kubaturze przekraczającej 1000 m3
 - Strefach pożarowych zawierających strefy zagrożenia wybuchem (niezależnie od ich kubatury).
-## Jak działa PWP? (Wymogi wg § 183 ust. 3 i 5 Warunków Technicznych)
+## Jak działa PWP? (Wymogi wg § 187 ust 5 Warunków Technicznych)
 - Przycisk uruchamiający PWP umieszcza się w pobliżu głównego wejścia do budynku lub złącza oraz odpowiednio go oznakowuje, tak aby strażacy mieli do niego natychmiastowy i bezproblemowy dostęp.
 - Uruchomienie następuje ręcznie – poprzez wciśnięcie przycisku sterowniczego, co wysyła impuls do wyzwalacza aparatów wykonawczych w rozdzielnicy.
 ## Przegląd systemu
