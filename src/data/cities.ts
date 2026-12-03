@@ -66,6 +66,7 @@ const silesianCities = [
   'Sośnicowice',
   'Strumień',
   'Szczyrk',
+  'Śląsk',
   'Świętochłowice',
   'Tarnowskie Góry',
   'Tychy',
